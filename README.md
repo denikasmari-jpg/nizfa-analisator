@@ -1,0 +1,1 @@
+# nizfa-analisator
